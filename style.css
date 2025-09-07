@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Hachi+Maru+Pop&display=swap');
+body{
+    margin: 0;   
+    padding:0;   
+}
+#Header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+    background-color: lightblue;
+    font-size: 60px;
+    font-family: 'Hachi Maru Pop', Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    padding: 0;
+    margin: 0;
+}
+#text{
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    position: absolute;
+    top: 50%;
+    left:35%;
+    border: 1px solid black;
+    border-radius:30px;
+    width: 30%;
+    height: 25px;  
+
+}
+#tasks{
+    height: 50vh;
+    background-color: lightgray;
+    overflow-y: auto;
+}
+textarea{
+    
+    width: 100%;
+    height: 100%;
+    border: none;
+    resize: none;
+    border-radius: 30px;
+    box-sizing: border-box;
+    text-align: center;
+    line-height: 21px;
+
+}
+#addTaskButton{
+    position: absolute;
+    top:50%;
+    left: 65.3%;
+    border: 1px solid black;
+    border-radius:30px;
+    width: 8%;
+    height: 25px;  
+    font-family: cursive;
+}
+#tasklist{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin:0;
+    padding-left: 30%;   
+    padding-top: 4%;
+    font-size: 20px;
+    font-family: 'Hachi Maru Pop',sans-serif; 
+    
+}
+
+
